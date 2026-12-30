@@ -1,5 +1,7 @@
 # Iterative Improvement — 2027 Vision Board
 
+**Live site:** [iterative-improvement-six.vercel.app](https://iterative-improvement-six.vercel.app)
+
 An interactive cosmic neural-constellation vision board for **2027**, built as a piece of sleek, minimalist digital art blending **Gunmetal & Electric Blue** (`#121619`, `#252D35`, `#53616E`, `#559CFF`, `#E1E8EF`) with **University of Illinois Urbana-Champaign** branding (`#13294B`, `#FF5F05`).
 
 > Spring 2027 transfer to UIUC · Statistics & Computer Science · Turning 20 · *error → feedback → adjustment → growth*
