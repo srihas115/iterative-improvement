@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel/
+scripts/commons_candidates.json
+scripts/openverse*.json
+.DS_Store
+*.log
+
+deliverables/iterative-improvement-standalone.html
+scripts/

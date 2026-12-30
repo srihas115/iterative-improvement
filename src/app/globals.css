@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+:root {
+  /* Gunmetal & Electric Blue (dominant foundation) */
+  --gunmetal-deep: #121619;
+  --gunmetal-surface: #1b2127;
+  --gunmetal-elevated: #252d35;
+  --steel-slate: #53616e;
+  --electric-blue: #559cff;
+  --titanium-silver: #e1e8ef;
+
+  /* UIUC surgical accents */
+  --illini-blue: #13294b;
+  --illini-orange: #ff5f05;
+  --warm-orange-glow: #ffb36b;
+
+  /* Unified tokens */
+  --deep-panel: rgba(18, 22, 25, 0.9);
+  --hairline: rgba(83, 97, 110, 0.36);
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--gunmetal-deep);
+    color: var(--titanium-silver);
+    font-family: var(--font-space-grotesk), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: dark;
+  }
+
+  ::selection {
+    background: rgba(85, 156, 255, 0.32);
+    color: #e1e8ef;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--electric-blue);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+}
+
+.font-mono-math {
+  font-family: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.subtle-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.subtle-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.subtle-scroll::-webkit-scrollbar-thumb {
+  background: rgba(83, 97, 110, 0.48);
+  border-radius: 999px;
+}
+.subtle-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(85, 156, 255, 0.55);
+}
+
+@keyframes neuralPulse {
+  0% {
+    stroke-dashoffset: 1000;
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  88% {
+    opacity: 0.72;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+.neural-impulse {
+  stroke-dasharray: 44 956;
+  animation: neuralPulse var(--pulse-duration, 9s) linear infinite;
+  animation-delay: var(--pulse-delay, 0s);
+}
+
+@keyframes targetBreathe {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.78;
+    transform: scale(1.05);
+  }
+}
+
+.target-breathe {
+  animation: targetBreathe 4.8s ease-in-out infinite;
+}
+
+@keyframes colonBlink {
+  0%,
+  48% {
+    opacity: 1;
+  }
+  50%,
+  98% {
+    opacity: 0.32;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.clock-colon {
+  animation: colonBlink 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .neural-impulse,
+  .target-breathe,
+  .clock-colon {
+    animation: none !important;
+  }
+  .neural-impulse {
+    opacity: 0 !important;
+  }
+}
